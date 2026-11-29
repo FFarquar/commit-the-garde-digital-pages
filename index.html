@@ -327,6 +327,13 @@
       #request-reserve-modal-overlay { position: absolute; inset: 0; pointer-events: none; }
       #request-reserve-modal-overlay:empty { display: none; }
       #request-reserve-modal-overlay > * { pointer-events: auto; }
+      /* islandBaseConfirmModal.ts — Aspern-Essling's "Island Base" special
+         rule, "move to Labau Island?" confirm raised from the Commit
+         Reserves sidebar, same voluntary-confirm-on-top-of-a-phase pattern
+         as the two overlays above. */
+      #island-base-confirm-modal-overlay { position: absolute; inset: 0; pointer-events: none; }
+      #island-base-confirm-modal-overlay:empty { display: none; }
+      #island-base-confirm-modal-overlay > * { pointer-events: auto; }
       /* withdrawConfirmModal.ts / wfbResultModal.ts — TB-time handshake A6
          (Withdraw From Battle): the top-bar button's confirm, and the result
          dialog shown to both players. Same voluntary-dialog-on-top pattern. */
@@ -507,7 +514,7 @@
          production bundle; main.ts only mounts it under import.meta.env.DEV. */
       #scenario-author-screen { display: none; overflow-y: auto; height: 100%; background: var(--color-bg); }
     </style>
-    <script type="module" crossorigin src="./assets/index-B6fPJEXw.js"></script>
+    <script type="module" crossorigin src="./assets/index-Cb5wBG2x.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-CpfGpAxC.css">
   </head>
   <body>
@@ -586,6 +593,7 @@
       <div id="end-activation-warning-modal-overlay"></div>
       <div id="exit-board-confirm-modal-overlay"></div>
       <div id="destroy-pontoon-confirm-modal-overlay"></div>
+      <div id="island-base-confirm-modal-overlay"></div>
       <div id="request-reserve-modal-overlay"></div>
       <div id="withdraw-confirm-modal-overlay"></div>
       <div id="wfb-result-modal-overlay"></div>
