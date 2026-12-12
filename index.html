@@ -385,6 +385,16 @@
       #redeploy-modal-overlay { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
       #redeploy-modal-overlay:empty { display: none; }
 
+      /* Fire/Assault/Rally/Reserve Commitment odds popout
+         (src/ui/play/combatPreviewPopover.ts) — human-reported 2026-12-12:
+         this used to render as an always-visible card at the top of
+         #play-inspector, which players weren't noticing. Same wrapper
+         pattern/z-index as #order-modal-overlay above; main.ts positions it
+         in whichever board corner stays clear of the acting hex and the
+         hovered target hex (combatPreviewPopover.ts's `safeCornerAnchor`). */
+      #combat-preview-popover-overlay { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
+      #combat-preview-popover-overlay:empty { display: none; }
+
       /* Night Movement's order popup (src/ui/play/nightOrderModal.ts) — same
          wrapper pattern/z-index as #redeploy-modal-overlay above; the two
          are never populated at once (choosing "Redeploy"/"Move" there
@@ -519,7 +529,7 @@
          production bundle; main.ts only mounts it under import.meta.env.DEV. */
       #scenario-author-screen { display: none; overflow-y: auto; height: 100%; background: var(--color-bg); }
     </style>
-    <script type="module" crossorigin src="./assets/index-Bbk4nYn8.js"></script>
+    <script type="module" crossorigin src="./assets/index-DYI5YYb9.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BBMy8m4p.css">
   </head>
   <body>
@@ -543,6 +553,7 @@
             <div id="view-controls"></div>
             <button id="log-toggle"></button>
             <div id="order-modal-overlay"></div>
+            <div id="combat-preview-popover-overlay"></div>
             <div id="redeploy-modal-overlay"></div>
             <div id="night-order-modal-overlay"></div>
             <div id="march-facing-modal-overlay"></div>
